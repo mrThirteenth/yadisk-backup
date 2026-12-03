@@ -1,0 +1,2 @@
+# bash-скрипты всегда с Unix-переводами строк (иначе на Windows ломается shebang)
+*.sh text eol=lf

@@ -1,0 +1,17 @@
+# конфиги и секреты
+*.conf
+.backup-my.cnf
+rclone.conf
+*.token
+.env
+
+# логи и временные файлы
+*.log
+*.tmp
+*.swp
+
+# бэкапы
+*.tgz
+*.tar.gz
+*.sql
+*.sql.gz
